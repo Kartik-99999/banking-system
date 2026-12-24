@@ -49,7 +49,14 @@ lib/                         put mysql-connector-j.jar here
 
 ## Setup
 
-1. **Database:** `mysql -u root -p < sql/schema.sql` (already done on this machine)
+Install JDK 17 or later and start MySQL. From the project root, check that both the Java runtime and compiler report version 17 or later.
+
+```sh
+java -version
+javac -version
+```
+
+1. **Database:** Run `mysql -u root -p < sql/schema.sql` in Bash to initialize the database.
 2. **Driver:** already in `lib/` (see `lib/README.md` for a fresh copy)
 3. **Config:** edit `db.user` / `db.password` in `db.properties` if needed
 
