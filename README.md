@@ -69,7 +69,9 @@ File → Project Structure → Modules → Dependencies → + JARs).
 
 **Web (browser):** run `WebMain`, then open http://localhost:8080.
 
-**Terminal:**
+**Terminal (Bash):**
+
+Run the compile command from the project root, then choose either launch command. To run both apps at once, open a second terminal in the same directory.
 
 ```bash
 javac -d out $(find src -name "*.java")
