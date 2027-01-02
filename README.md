@@ -88,6 +88,16 @@ GET /api/account /api/balance /api/history?limit=50 /api/admin/accounts,
 Register also logs you in and returns the full account details for the receipt page.
 Logged-in calls send the login token in the X-Token header.
 
+## Run the tests
+
+With Bash and JDK 17 or later, run this from the project root. These tests work without MySQL or a running application.
+
+```bash
+bash tests/run.sh
+```
+
+The script compiles and runs each `tests/*Test.java` class with a `main` method in the default package. It stops on the first failure and removes the temporary build directory on exit.
+
 ## Deploy
 
 Backend + MySQL on Render, static frontend on Vercel — see [DEPLOY.md](DEPLOY.md).
